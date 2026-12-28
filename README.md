@@ -2,12 +2,6 @@
 
 > **Transformando Dados em Decisões Estratégicas**
 
-Site de portfólio pessoal desenvolvido para o **Bootcamp 1** do curso de Ciência de Dados e Machine Learning — CEUB.
-
-🌐 **GitHub Pages:** [(https://leonardolinsabreu.github.io/Projeto_Bootcamp_1)](https://leonardolinsabreu.github.io/Bootcamp_Project_1/)
-
----
-
 ## 📌 Seções do site
 
 | Seção | Descrição |
